@@ -1,0 +1,147 @@
+.coral-pixels-regular {
+  font-family: "Coral Pixels", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+    margin: 0;
+    font-family: monospace;
+    font-size: 16px;
+}
+
+p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin: 20px 0;
+}
+
+strong {
+    font-weight: bold;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: rgb(255, 136, 0);
+    font-weight: normal;
+    font-family: "Coral Pixels";
+}
+
+.section {
+    width: 100%;
+    text-align: center;
+    background: rgb(167, 167, 167);
+    color:rgb(82, 82, 82)
+}
+
+.section--dark {
+    background: rgb(82, 82, 82);
+    color:rgb(172, 172, 172);
+}
+
+.section__content {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+.banner {
+    display: flex;
+    justify-content: space-between;
+}
+
+.banner__logo {
+    height: 50px;
+    display: block;
+}
+
+#hero {
+    background: url(../kuvat/Desert.jpg);
+    background-size: cover;
+}
+
+.ctabox {
+    margin: 100px 0;
+    max-width: 500px;
+    text-align: left;
+}
+
+.ctabox__heading {
+    font-size: 3.2em;
+    margin-top: 0;
+}
+
+.ctabox__content p {
+    font-size: 1.15em;
+}
+
+.button {
+    text-decoration: none;
+    border: 2px solid rgb(172, 172, 172);
+    border-radius: 2px;
+    font-weight: bold;
+    display: inline-block;
+    background:rgb(82, 82, 82);
+    color: rgb(255, 174, 0);
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.button:hover {
+    background: rgb(255, 136, 0);
+}
+
+.button i {
+    padding-top: 5px;
+}
+
+.icongroup {
+    display: flex;
+    align-self: center;
+}
+
+.icongroup__icon {
+    font-size: 1.75rem;
+    color:rgb(255, 174, 0);
+    text-decoration: none;
+}
+
+.icongroup__icon:not(:last-child) {
+    margin-right: 15px;
+}
+
+.icongroup__icon:hover {
+    transform: scaleY(200%);
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 1rem;
+}
+
+.grid__item {
+    box-sizing: border-box;
+    width: 25%;
+    padding: 20px;
+}
+
+.grid__text {
+    margin-top: 10px;
+    font-size: 1.15em;
+    font-weight: bold;
+}
+
+@media screen and (max-width: 780px) {
+    .ctabox {
+        font-size: 0.85rem;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    .grid {
+        font-size: 0.85rem;
+    }
+    .grid__item {
+        width: 50%;
+    }
+}
